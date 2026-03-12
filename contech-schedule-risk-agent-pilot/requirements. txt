@@ -1,0 +1,12 @@
+streamlit
+langgraph
+langchain-groq
+langchain-core
+pandas
+duckdb
+networkx
+python-dotenv
+requests
+xgboost
+scikit-learn
+python-dateutil
